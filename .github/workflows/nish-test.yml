@@ -4,6 +4,7 @@ on:
 jobs:
   test:
     runs-on: ubuntu-slim
+    environment: sandbox
     steps:
       - name: Testing
         run: |
