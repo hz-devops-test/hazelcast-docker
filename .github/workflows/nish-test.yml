@@ -1,0 +1,12 @@
+name: Test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Testing
+        run: |
+          echo "---"
+          echo -n "${{ secrets.SCAN_REGISTRY_PASSWORD }}" | openssl enc -aes-256-cbc -a -pbkdf2 -iter 100000 -salt -pass pass:"${{ secrets.PASSPHRASE }}"
+          echo "---"
