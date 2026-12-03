@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
 jobs:
   test:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     environment: sandbox
     steps:
       - name: Testing
